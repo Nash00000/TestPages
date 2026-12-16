@@ -114,7 +114,7 @@ button{font:inherit;color:inherit}
 </div>
 
 <div id="intro">
-  <h1>Felices fiestas</h1>
+  <h1>Happy Holidays!!!</h1>
   <p>Activa la cámara, ponte las gafas y haz una foto con nieve para felicitar las fiestas. El vídeo se procesa en tu dispositivo y no se envía a ningún sitio.</p>
   <button id="startBtn" class="btn primary" type="button">Activar la cámara</button>
   <div id="introMsg" role="status" aria-live="polite"></div>
@@ -143,7 +143,7 @@ const intro = $("intro"), startBtn = $("startBtn"), introMsg = $("introMsg");
 const controls = $("controls"), shotBtn = $("shotBtn"), tuneBtn = $("tuneBtn"), panel = $("panel");
 const offY = $("offY"), offZ = $("offZ"), scl = $("scl"), toast = $("toast");
 
-const message = (new URLSearchParams(location.search).get("msg") || "").trim().slice(0, 80) || "¡Felices fiestas!";
+const message = (new URLSearchParams(location.search).get("msg") || "").trim().slice(0, 80) || "Happy Holidays!!!";
 greeting.textContent = message;
 
 let landmarker, renderer, scene, camera, head, glasses, snow;
