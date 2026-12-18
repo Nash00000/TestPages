@@ -1,0 +1,2 @@
+Guarda aquí los modelos 3D propios (.glb o .gltf).
+Para usarlos, crea un efecto con modelEffect (consulta js/core/model-effect.js y el README.md).
